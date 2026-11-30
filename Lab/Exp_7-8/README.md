@@ -72,3 +72,19 @@ Tasks are stored in memory and will reset when the page is refreshed.
 ## 📌 Conclusion
 
 This experiment demonstrates how modern JavaScript and DOM event handling can be combined to create an interactive client-side application.
+
+
+## How to Make (Step by Step)
+
+1. Create the project folder and the files listed in this README.
+2. Add the required HTML, CSS, JavaScript, server, database, or data logic.
+3. Connect the files and implement the features described above.
+4. Test each feature locally and correct any errors.
+
+## Steps to Run
+
+1. Open a terminal in this experiment folder.
+2. Install the required dependencies, if any.
+3. Start the local server or open the HTML file as described above.
+4. Open the displayed local URL in a browser and test the application.
+

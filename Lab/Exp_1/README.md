@@ -33,3 +33,19 @@ To design and develop a comprehensive, well-structured, single-page web applicat
 ## 📌 Conclusion
 
 Through this experiment, a complete single-page web application ("Gaming Arena") was successfully built using standard HTML5 tags. The lab work demonstrated practical application of semantic document structures, form controls, media capabilities, and graphics elements while aligning with backend template rendering requirements.
+
+
+## How to Make (Step by Step)
+
+1. Create the project folder and the files listed in this README.
+2. Add the required HTML, CSS, JavaScript, server, database, or data logic.
+3. Connect the files and implement the features described above.
+4. Test each feature locally and correct any errors.
+
+## Steps to Run
+
+1. Open a terminal in this experiment folder.
+2. Install the required dependencies, if any.
+3. Start the local server or open the HTML file as described above.
+4. Open the displayed local URL in a browser and test the application.
+

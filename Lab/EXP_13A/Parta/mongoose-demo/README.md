@@ -49,3 +49,19 @@ Storing plain-text passwords is a major security flaw. `bcrypt` applies a crypto
 ## 📌 Conclusion
 
 In this experiment, an Express web application was integrated with MongoDB using the Mongoose ODM. The lab demonstrated database connection setup, Schema and Model creation, asynchronous document querying and saving, `bcrypt` password hashing, unique index constraint enforcement, and user authentication workflows.
+
+
+## How to Make (Step by Step)
+
+1. Create the project folder and the files listed in this README.
+2. Add the required HTML, CSS, JavaScript, server, database, or data logic.
+3. Connect the files and implement the features described above.
+4. Test each feature locally and correct any errors.
+
+## Steps to Run
+
+1. Open a terminal in this experiment folder.
+2. Install the required dependencies, if any.
+3. Start the local server or open the HTML file as described above.
+4. Open the displayed local URL in a browser and test the application.
+

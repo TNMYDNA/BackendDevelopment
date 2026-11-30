@@ -52,3 +52,19 @@ Express is a minimalist web framework providing simplified routing (`app.get()`,
 ## 📌 Conclusion
 
 In this experiment, a complete Node.js web application was built using Express.js and EJS. The lab demonstrated setting up NPM dependencies, handling GET/POST requests, parsing route parameters and query strings, rendering dynamic EJS templates, and automating development workflows with Nodemon.
+
+
+## How to Make (Step by Step)
+
+1. Create the project folder and the files listed in this README.
+2. Add the required HTML, CSS, JavaScript, server, database, or data logic.
+3. Connect the files and implement the features described above.
+4. Test each feature locally and correct any errors.
+
+## Steps to Run
+
+1. Open a terminal in this experiment folder.
+2. Install the required dependencies, if any.
+3. Start the local server or open the HTML file as described above.
+4. Open the displayed local URL in a browser and test the application.
+

@@ -567,3 +567,20 @@ PostgreSQL `jsonb` provides a flexible document-style data model while retaining
 The practical queries demonstrated JSONB extraction, containment, updates, and GIN indexing. The same product data was also recreated in MongoDB, showing that both PostgreSQL with JSONB and MongoDB can handle flexible document-style data, but their query syntax and database models are different.
 
 The exercise demonstrates that PostgreSQL can combine structured SQL data with flexible JSONB data without requiring a separate NoSQL database for every use case.
+
+
+## How to Make (Step by Step)
+
+1. Create the project folder and the files listed in this README.
+2. Define the data, routes, queries, templates, or application logic described above.
+3. Install the required runtime packages and configure any database or service.
+4. Test the example using the commands and sample inputs provided in this folder.
+
+## Steps to Run
+
+1. Open a terminal in this folder.
+2. Install dependencies and start any required database or service.
+3. Run the command shown in this README.
+4. Open the local URL, execute the database query, or inspect the generated output.
+5. Stop the server or container when finished.
+
