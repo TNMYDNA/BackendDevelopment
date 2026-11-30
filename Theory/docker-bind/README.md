@@ -1,7 +1,7 @@
 # Docker Bind Mount Example
 
 
-<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
+<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
 **SAP ID:** 590014609
 
 This folder demonstrates how to share a file from the host machine with a Docker container using a bind mount.

@@ -5,7 +5,7 @@ permalink: /Lab/Exp_7-8/
 ---
 
 
-<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
+<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
 # Experiment 7–8 — ES6 To-Do Application
 
 **SAP ID:** 590014609

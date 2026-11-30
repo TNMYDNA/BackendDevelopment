@@ -1,7 +1,7 @@
 # Assignment 2 — PostgreSQL as SQL + NoSQL: Working with JSONB
 
 
-<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
+<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
 **SAP ID:** 590014609
 
 ## Learning Objective

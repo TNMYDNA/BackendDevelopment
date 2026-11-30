@@ -5,7 +5,7 @@ permalink: /Theory/Lecture%2015/
 ---
 
 
-<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
+<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
 # Lecture 15 — ORM, MongoDB, and Data Validation
 
 **SAP ID:** 590014609

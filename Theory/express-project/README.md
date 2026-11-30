@@ -12,7 +12,7 @@ From this directory, install the dependencies:
 npm install
 ```
 
-<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
+<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
 
 
 ## How to Make (Step by Step)
