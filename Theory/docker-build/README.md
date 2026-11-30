@@ -16,6 +16,8 @@ docker build -t theory-nginx .
 docker run --rm -p 8082:80 theory-nginx
 ```
 
+<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
+
 
 ## How to Make (Step by Step)
 

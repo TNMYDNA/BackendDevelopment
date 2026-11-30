@@ -45,3 +45,5 @@ Laboratory experiments and backend projects:
 ![]()
 Published site
 The GitHub Pages site is available at https://tnmydna.github.io/BackendDevelopment/
+
+<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>

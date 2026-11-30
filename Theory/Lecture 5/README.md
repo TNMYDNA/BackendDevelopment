@@ -4,6 +4,8 @@ title: Lecture 5 — FastAPI CRUD and API Documentation
 permalink: /Theory/Lecture%205/
 ---
 
+
+<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
 # Lecture 5 — FastAPI CRUD and API Documentation
 
 **SAP ID:** 590014609

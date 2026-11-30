@@ -4,6 +4,8 @@ title: Lecture 13 — Relational and NoSQL Databases
 permalink: /Theory/Lecture%2013/
 ---
 
+
+<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
 # Lecture 13 — Relational and NoSQL Databases
 
 **SAP ID:** 590014609

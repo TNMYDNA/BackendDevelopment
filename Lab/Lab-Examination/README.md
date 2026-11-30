@@ -1,5 +1,7 @@
 # Lab Examination — MongoDB Notes Application
 
+
+<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
 **SAP ID:** 590014609
 
 **Course:** Backend Development

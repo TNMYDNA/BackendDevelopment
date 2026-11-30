@@ -4,6 +4,8 @@ title: Assignment 1 — Notes Manager
 permalink: /Theory/Assignment-1/
 ---
 
+
+<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
 # Assignment 1: Notes Manager
 **(SAP:- 590014609)**
 

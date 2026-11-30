@@ -4,6 +4,8 @@ title: Lecture 14 — Database Design and Normalization
 permalink: /Theory/Lecture%2014/
 ---
 
+
+<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
 # Lecture 14 — Database Design and Normalization
 
 **SAP ID:** 590014609

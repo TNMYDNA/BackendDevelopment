@@ -4,6 +4,8 @@ title: Lecture 7 — Browser Storage and JSON
 permalink: /Theory/Lecture%207/
 ---
 
+
+<p><a href="./README.md" download="README.md">⬇️ Download this README</a></p>
 # Lecture 7 — Browser Storage and JSON
 
 **SAP ID:** 590014609
