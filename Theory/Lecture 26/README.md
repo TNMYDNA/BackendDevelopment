@@ -5,7 +5,7 @@ permalink: /Theory/Lecture%2026/
 ---
 
 
-<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
+
 # Lecture 26 — Django Student Management API
 
 **SAP ID:** 590014609
@@ -62,4 +62,6 @@ python manage.py createsuperuser
 3. Run the command shown in this README.
 4. Open the local URL, execute the database query, or inspect the generated output.
 5. Stop the server or container when finished.
+
+<p style="text-align:center; margin-top:32px;"><a href="./README.pdf" download="README.pdf" style="display:inline-block; padding:18px 32px; border:2px solid #9aa7b2; border-radius:10px; background:#ffffff; color:#1f2937; font-size:24px; text-decoration:none;">PDF</a></p>
 

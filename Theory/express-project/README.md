@@ -12,7 +12,9 @@ From this directory, install the dependencies:
 npm install
 ```
 
-<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
+<p style="text-align:center; margin-top:32px;"><a href="./README.pdf" download="README.pdf" style="display:inline-block; padding:18px 32px; border:2px solid #9aa7b2; border-radius:10px; background:#ffffff; color:#1f2937; font-size:24px; text-decoration:none;">PDF</a></p>
+
+
 
 
 ## How to Make (Step by Step)

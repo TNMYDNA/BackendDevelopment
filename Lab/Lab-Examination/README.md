@@ -1,7 +1,7 @@
 # Lab Examination — MongoDB Notes Application
 
 
-<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
+
 **SAP ID:** 590014609
 
 **Course:** Backend Development
@@ -97,4 +97,6 @@ This examination project combines Express routing, MongoDB persistence, form han
 2. Install the required dependencies, if any.
 3. Start the local server or open the HTML file as described above.
 4. Open the displayed local URL in a browser and test the application.
+
+<p style="text-align:center; margin-top:32px;"><a href="./README.pdf" download="README.pdf" style="display:inline-block; padding:18px 32px; border:2px solid #9aa7b2; border-radius:10px; background:#ffffff; color:#1f2937; font-size:24px; text-decoration:none;">PDF</a></p>
 

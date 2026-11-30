@@ -1,6 +1,7 @@
 # Backend_class
 (SAP:- 590014609)
 
+
 This repository contains my Backend Development class theory work and laboratory projects.
 
 ## Project structure
@@ -46,4 +47,5 @@ Laboratory experiments and backend projects:
 Published site
 The GitHub Pages site is available at https://tnmydna.github.io/BackendDevelopment/
 
-<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
+<p style="text-align:center; margin-top:32px;"><a href="./README.pdf" download="README.pdf" style="display:inline-block; padding:18px 32px; border:2px solid #9aa7b2; border-radius:10px; background:#ffffff; color:#1f2937; font-size:24px; text-decoration:none;">PDF</a></p>
+
