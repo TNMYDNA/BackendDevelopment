@@ -142,10 +142,58 @@
             padding: 20px;
             color: #aaa;
         }
+
+        .pdf-button {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 10;
+            padding: 12px 18px;
+            border: 1px solid #9185ff;
+            border-radius: 6px;
+            background-color: #6558d8;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+        }
+
+        .pdf-button:hover {
+            background-color: #7c6cff;
+        }
+
+        @media print {
+            .pdf-button {
+                display: none;
+            }
+
+            body {
+                background-color: white;
+                color: black;
+            }
+
+            header,
+            section,
+            article,
+            aside,
+            footer,
+            .game,
+            details {
+                break-inside: avoid;
+            }
+
+            a {
+                color: black;
+            }
+        }
     </style>
 </head>
 
 <body>
+
+<button class="pdf-button" type="button" onclick="window.print()">
+    Download Page as PDF
+</button>
 
 <header>
 

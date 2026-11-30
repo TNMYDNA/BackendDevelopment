@@ -20,6 +20,35 @@ To design and develop a comprehensive, well-structured, single-page web applicat
 
 ---
 
+## 🛠️ How to Make the Web Page
+
+1. Create an HTML5 document with `<!DOCTYPE html>` and set the document language to English.
+2. Add the page metadata, title, and CSS styles inside the `<head>` element.
+3. Build the layout using semantic elements such as `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, and `<footer>`.
+4. Add HTML5 content elements including headings, paragraphs, lists, tables, forms, `<details>`, `<audio>`, `<video>`, `<svg>`, and `<canvas>`.
+5. Add form controls such as text, email, password, number, date, time, URL, search, file, range, color, radio buttons, checkboxes, and a datalist.
+6. Add the **Download Page as PDF** button. It opens the browser print dialog, where the page can be saved as a PDF.
+7. Open `Exp_1/parta/index.html` in a web browser and test every section and form control.
+
+## 📋 Requirements
+
+- A computer with a modern web browser such as Chrome, Edge, Firefox, or Safari.
+- A text editor or IDE such as VS Code.
+- Basic knowledge of HTML5 and CSS.
+- No server, database, or external package is required.
+- Optional: local `gaming.mp3` and `gameplay.mp4` files for the multimedia section.
+
+## ▶️ Steps to Run
+
+1. Open the project folder in a text editor.
+2. Navigate to `Exp_1/parta/index.html`.
+3. Double-click the file, or open it in a web browser.
+4. Browse through the navigation links and test the form, multimedia, SVG, and canvas sections.
+5. Click **Download Page as PDF**.
+6. In the print dialog, select **Save as PDF**, choose a destination, and click **Save**.
+
+---
+
 ## 📝 Practice Tasks
 
 1. **Blog Post Page**: Build a blog post using semantic elements (`<header>`, `<article>`, `<aside>`, `<footer>`).
