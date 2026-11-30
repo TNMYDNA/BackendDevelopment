@@ -4,7 +4,7 @@ title: Experiment 10: jQuery DOM Manipulation and AJAX
 ---
 
 
-<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
+<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
 # Experiment 10: jQuery DOM Manipulation and AJAX
 
 **Course:** Backend Development  

@@ -1,7 +1,7 @@
 # Experiment 15 — Django To-Do Application
 
 
-<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
+<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
 **SAP ID:** 590014609
 
 **Course:** Backend Development

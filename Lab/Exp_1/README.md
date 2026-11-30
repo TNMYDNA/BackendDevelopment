@@ -1,7 +1,7 @@
 # Experiment 1: Create a Web Page with All Possible Elements of HTML5
 
 
-<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
+<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
 **Course:** Backend Development  
 **(SAP:- 590014609)**
 

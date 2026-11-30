@@ -5,7 +5,7 @@ permalink: /Theory/Lecture%2026/
 ---
 
 
-<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
+<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
 # Lecture 26 — Django Student Management API
 
 **SAP ID:** 590014609

@@ -5,7 +5,7 @@ permalink: /Theory/Lecture%203/
 ---
 
 
-<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
+<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
 # Lecture 3 — Backend Routes and Responses
 
 **SAP ID:** 590014609

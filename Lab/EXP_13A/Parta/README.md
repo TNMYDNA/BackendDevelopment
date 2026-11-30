@@ -5,7 +5,7 @@ permalink: /Lab/EXP_13A/Parta/
 ---
 
 
-<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
+<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
 # Experiment 13 Part A: MongoDB, Mongoose, and Express User Registration and Login System
 
 **Course:** Backend Development  

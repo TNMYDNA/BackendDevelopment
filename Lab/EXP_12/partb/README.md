@@ -1,7 +1,7 @@
 # Experiment 12 Part B: Session & Cookie State Management in Node.js
 
 
-<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
+<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
 **Course:** Backend Development  
 **(SAP:- 590014609)**
 

@@ -4,7 +4,7 @@ title: Experiment 9: Asynchronous Data Exchange Using AJAX
 ---
 
 
-<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
+<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
 # Experiment 9: Asynchronous Data Exchange Using AJAX
 
 **Course:** Backend Development  

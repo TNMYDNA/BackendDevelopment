@@ -5,7 +5,7 @@ permalink: /Lab/Exp_5/
 ---
 
 
-<p><a href="./README.pdf" download="README.pdf">⬇️ Download this README as PDF</a></p>
+<p><a href="./README.pdf" download="README.pdf">PDF</a></p>
 # Experiment 5 — JavaScript Fundamentals
 
 **SAP ID:** 590014609
