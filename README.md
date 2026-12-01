@@ -42,6 +42,12 @@ Laboratory experiments and backend projects:
 - [Experiment 13A: MongoDB and Mongoose](Lab/EXP_13A/Parta/README.md)
 - [Experiment 15: Django To-Do Application](Lab/Exp_15/README.md)
 
+## Evaluation
+
+End-term examination project:
+
+- [End Examination: Containerized Django To-Do Application](Evaluation/README.md)
+
 
 ![]()
 Published site
