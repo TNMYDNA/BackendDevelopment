@@ -73,5 +73,18 @@ In this experiment, session and cookie management mechanisms were successfully i
 3. Start the local server or open the HTML file as described above.
 4. Open the displayed local URL in a browser and test the application.
 
+## 💡 Code Snippet
+
+```js
+function authMiddleware(req, res, next) {
+  if (req.session.user) return next();
+  res.redirect('/login');
+}
+
+app.get('/dashboard', authMiddleware, (req, res) => {
+  res.send(`Welcome, ${req.session.user.username}`);
+});
+```
+
 <p style="text-align:center; margin-top:32px;"><a href="./README.pdf" download="README.pdf" style="display:inline-block; padding:18px 32px; border:2px solid #9aa7b2; border-radius:10px; background:#ffffff; color:#1f2937; font-size:24px; text-decoration:none;">PDF</a></p>
 

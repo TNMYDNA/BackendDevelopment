@@ -51,5 +51,20 @@ Through this experiment, a complete single-page web application ("Gaming Arena")
 3. Start the local server or open the HTML file as described above.
 4. Open the displayed local URL in a browser and test the application.
 
+## 💡 Code Snippet
+
+```html
+<header>
+  <h1>Gaming Arena</h1>
+  <nav><a href="#games">Games</a></nav>
+</header>
+<main>
+  <section id="games">
+    <h2>Featured Games</h2>
+    <article><h3>Shadow Siege</h3><p>Multiplayer tactical game.</p></article>
+  </section>
+</main>
+```
+
 <p style="text-align:center; margin-top:32px;"><a href="./README.pdf" download="README.pdf" style="display:inline-block; padding:18px 32px; border:2px solid #9aa7b2; border-radius:10px; background:#ffffff; color:#1f2937; font-size:24px; text-decoration:none;">PDF</a></p>
 

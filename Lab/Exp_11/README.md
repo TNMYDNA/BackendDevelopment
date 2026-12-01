@@ -103,5 +103,18 @@ This experiment demonstrates a decoupled single-page academic portal that retrie
 3. Start the local server or open the HTML file as described above.
 4. Open the displayed local URL in a browser and test the application.
 
+## 💡 Code Snippet
+
+```js
+function applyFilters(students, query, course) {
+  const text = query.toLowerCase().trim();
+  return students.filter(student => {
+    const matchesQuery = student.name.toLowerCase().includes(text) ||
+      String(student.id).includes(text) || student.email.toLowerCase().includes(text);
+    return matchesQuery && (course === 'ALL' || student.course === course);
+  });
+}
+```
+
 <p style="text-align:center; margin-top:32px;"><a href="./README.pdf" download="README.pdf" style="display:inline-block; padding:18px 32px; border:2px solid #9aa7b2; border-radius:10px; background:#ffffff; color:#1f2937; font-size:24px; text-decoration:none;">PDF</a></p>
 

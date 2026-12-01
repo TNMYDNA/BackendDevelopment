@@ -70,5 +70,18 @@ In this experiment, a complete Node.js web application was built using Express.j
 3. Start the local server or open the HTML file as described above.
 4. Open the displayed local URL in a browser and test the application.
 
+## 💡 Code Snippet
+
+```js
+app.get('/calculate', (req, res) => {
+  const n1 = Number(req.query.num1);
+  const n2 = Number(req.query.num2);
+  if (Number.isNaN(n1) || Number.isNaN(n2)) {
+    return res.status(400).json({ error: 'Invalid numbers' });
+  }
+  res.json({ result: n1 + n2 });
+});
+```
+
 <p style="text-align:center; margin-top:32px;"><a href="./README.pdf" download="README.pdf" style="display:inline-block; padding:18px 32px; border:2px solid #9aa7b2; border-radius:10px; background:#ffffff; color:#1f2937; font-size:24px; text-decoration:none;">PDF</a></p>
 

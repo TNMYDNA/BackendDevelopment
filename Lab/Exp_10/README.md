@@ -113,5 +113,18 @@ This experiment demonstrates how jQuery simplifies browser-side development. It 
 3. Start the local server or open the HTML file as described above.
 4. Open the displayed local URL in a browser and test the application.
 
+## 💡 Code Snippet
+
+```js
+$('#btnToggleClass').on('click', function () {
+  $('#targetBox').toggleClass('highlight');
+  $('#p1Feedback').text('Class toggled successfully.');
+});
+
+$.getJSON('students.json')
+  .done(data => console.log(data.students))
+  .fail(() => console.error('Unable to load students'));
+```
+
 <p style="text-align:center; margin-top:32px;"><a href="./README.pdf" download="README.pdf" style="display:inline-block; padding:18px 32px; border:2px solid #9aa7b2; border-radius:10px; background:#ffffff; color:#1f2937; font-size:24px; text-decoration:none;">PDF</a></p>
 
